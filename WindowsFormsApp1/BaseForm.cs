@@ -4,11 +4,11 @@ using System.Windows.Forms;
 
 namespace WindowsFormsApp1
 {
-    public class BaseForm : Form
-    {
-        private Timer activityTimer;
-        private DateTime lastActivityTime;
-        private int timeoutSeconds;      // время бездействия в секундах
+ //   public class BaseForm : Form
+ //   {
+ //       private Timer activityTimer;
+ //       private DateTime lastActivityTime;
+  //      private int timeoutSeconds;      // время бездействия в секундах
         private bool enabled;            // включена ли блокировка
         private bool isLocked = false;   // заблокирована ли форма
         private Form notificationForm = null; // окно предупреждения
