@@ -41,6 +41,10 @@ namespace WindowsFormsApp1
             this.label3 = new System.Windows.Forms.Label();
             this.button5 = new System.Windows.Forms.Button();
             this.comboBox2 = new System.Windows.Forms.ComboBox();
+            this.btnPrevPage = new System.Windows.Forms.Button();
+            this.btnNextPage = new System.Windows.Forms.Button();
+            this.cmbPageSize = new System.Windows.Forms.ComboBox();
+            this.lblPageInfo = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -62,7 +66,7 @@ namespace WindowsFormsApp1
             // 
             this.button1.BackColor = System.Drawing.Color.Wheat;
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.button1.Location = new System.Drawing.Point(12, 508);
+            this.button1.Location = new System.Drawing.Point(377, 508);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(117, 56);
             this.button1.TabIndex = 1;
@@ -74,7 +78,7 @@ namespace WindowsFormsApp1
             // 
             this.btnEdit.BackColor = System.Drawing.Color.Wheat;
             this.btnEdit.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.btnEdit.Location = new System.Drawing.Point(135, 508);
+            this.btnEdit.Location = new System.Drawing.Point(500, 508);
             this.btnEdit.Name = "btnEdit";
             this.btnEdit.Size = new System.Drawing.Size(117, 56);
             this.btnEdit.TabIndex = 2;
@@ -86,7 +90,7 @@ namespace WindowsFormsApp1
             // 
             this.btnDelet.BackColor = System.Drawing.Color.Wheat;
             this.btnDelet.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.btnDelet.Location = new System.Drawing.Point(258, 508);
+            this.btnDelet.Location = new System.Drawing.Point(623, 508);
             this.btnDelet.Name = "btnDelet";
             this.btnDelet.Size = new System.Drawing.Size(125, 56);
             this.btnDelet.TabIndex = 3;
@@ -104,7 +108,6 @@ namespace WindowsFormsApp1
             this.button4.TabIndex = 8;
             this.button4.Text = "Назад";
             this.button4.UseVisualStyleBackColor = false;
-            this.button4.Click += new System.EventHandler(this.button4_Click_1);
             // 
             // label1
             // 
@@ -184,12 +187,61 @@ namespace WindowsFormsApp1
             this.comboBox2.Size = new System.Drawing.Size(177, 32);
             this.comboBox2.TabIndex = 19;
             // 
+            // btnPrevPage
+            // 
+            this.btnPrevPage.BackColor = System.Drawing.Color.Wheat;
+            this.btnPrevPage.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.btnPrevPage.Location = new System.Drawing.Point(12, 508);
+            this.btnPrevPage.Name = "btnPrevPage";
+            this.btnPrevPage.Size = new System.Drawing.Size(99, 56);
+            this.btnPrevPage.TabIndex = 20;
+            this.btnPrevPage.Text = "Влево";
+            this.btnPrevPage.UseVisualStyleBackColor = false;
+            // 
+            // btnNextPage
+            // 
+            this.btnNextPage.BackColor = System.Drawing.Color.Wheat;
+            this.btnNextPage.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.btnNextPage.Location = new System.Drawing.Point(117, 508);
+            this.btnNextPage.Name = "btnNextPage";
+            this.btnNextPage.Size = new System.Drawing.Size(97, 56);
+            this.btnNextPage.TabIndex = 21;
+            this.btnNextPage.Text = "Вправо";
+            this.btnNextPage.UseVisualStyleBackColor = false;
+            this.btnNextPage.Click += new System.EventHandler(this.btnNextPage_Click_1);
+            // 
+            // cmbPageSize
+            // 
+            this.cmbPageSize.BackColor = System.Drawing.Color.Wheat;
+            this.cmbPageSize.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbPageSize.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.cmbPageSize.FormattingEnabled = true;
+            this.cmbPageSize.Location = new System.Drawing.Point(263, 532);
+            this.cmbPageSize.Name = "cmbPageSize";
+            this.cmbPageSize.Size = new System.Drawing.Size(76, 32);
+            this.cmbPageSize.TabIndex = 22;
+            // 
+            // lblPageInfo
+            // 
+            this.lblPageInfo.AutoSize = true;
+            this.lblPageInfo.BackColor = System.Drawing.Color.Ivory;
+            this.lblPageInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.lblPageInfo.Location = new System.Drawing.Point(220, 496);
+            this.lblPageInfo.Name = "lblPageInfo";
+            this.lblPageInfo.Size = new System.Drawing.Size(153, 24);
+            this.lblPageInfo.TabIndex = 23;
+            this.lblPageInfo.Text = "Страница 1 из 1";
+            // 
             // Product
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(893, 576);
+            this.Controls.Add(this.lblPageInfo);
+            this.Controls.Add(this.cmbPageSize);
+            this.Controls.Add(this.btnNextPage);
+            this.Controls.Add(this.btnPrevPage);
             this.Controls.Add(this.comboBox2);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.label3);
@@ -226,5 +278,9 @@ namespace WindowsFormsApp1
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Button button5;
         private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.Button btnPrevPage;
+        private System.Windows.Forms.Button btnNextPage;
+        private System.Windows.Forms.ComboBox cmbPageSize;
+        private System.Windows.Forms.Label lblPageInfo;
     }
 }
