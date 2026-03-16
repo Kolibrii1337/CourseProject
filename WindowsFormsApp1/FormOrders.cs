@@ -673,11 +673,11 @@ namespace WindowsFormsApp1
             }
         }
 
- //       private void btnShowPhone_Click(object sender, EventArgs e)
-  //      {
-//            showFullPhoneNumbers = !showFullPhoneNumbers;
- //           btnShowPhone.Text = showFullPhoneNumbers ? "Скрыть номера" : "Показать номера";
-   //         dataGridView1.Refresh();
-  //      }
+        private void btnShowPhone_Click(object sender, EventArgs e)
+        {
+           showFullPhoneNumbers = !showFullPhoneNumbers;
+           btnShowPhone.Text = showFullPhoneNumbers ? "Скрыть номера" : "Показать номера";
+           dataGridView1.Refresh();
+       }
     }
 }
